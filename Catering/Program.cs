@@ -4,13 +4,21 @@ public static class Program
 {
     public static void Main(string[] args)
     {
-        Teacher teacher = new Teacher(50, "Andrey", Sex.Male);
-        Person student = new Person();
+        Singer singer = new Singer("Chris", Sex.Male, 36);
+        Song song = singer.ReleaseSong();
 
-        student.Age = 10;
+        Console.WriteLine(song.Name);
+        Console.WriteLine(song.Author.Name);
+
+        Music music = singer.ProduceMusic();
+
+        GC.Collect();
+
+        Console.WriteLine(music.Genre);
+        Console.WriteLine(music.Style);
+
+        Concert concert = new Concert();
         
-        Console.WriteLine(student.Age);
-        teacher.Method1(student);
-        Console.WriteLine(student.Age);
+        concert.StartConcert();
     }
 }
