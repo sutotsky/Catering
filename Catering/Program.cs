@@ -4,21 +4,17 @@ public static class Program
 {
     public static void Main(string[] args)
     {
-        Singer singer = new Singer("Chris", Sex.Male, 36);
-        Song song = singer.ReleaseSong();
+        DateTime birthday = new DateTime(1982, 3, 10);
+        LifeCalculator calculator = new LifeCalculator();
+        int result = calculator.CalculatesDayLifeDuration(birthday);
 
-        Console.WriteLine(song.Name);
-        Console.WriteLine(song.Author.Name);
+        Console.WriteLine(result);
 
-        Music music = singer.ProduceMusic();
+        Show show = new Show();
 
-        GC.Collect();
+        Int32 result1 = show.TotalTicketSold(19500, 20000);
 
-        Console.WriteLine(music.Genre);
-        Console.WriteLine(music.Style);
-
-        Concert concert = new Concert();
-        
-        concert.StartConcert();
+        Console.WriteLine(result1);
+        Console.WriteLine(show.EstimatedAttendance);
     }
 }
