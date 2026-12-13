@@ -4,13 +4,9 @@ public static class Program
 {
     public static void Main(string[] args)
     {
-        Teacher teacher = new Teacher(50, "Andrey", Sex.Male);
-        Person student = new Person();
+        DateTime birthday = new DateTime(1982, 03, 10);
+        Int32 amountOfDaysLived = LifeCalculator.CalculatesDayLifeDuration(birthday);
 
-        student.Age = 10;
-        
-        Console.WriteLine(student.Age);
-        teacher.Method1(student);
-        Console.WriteLine(student.Age);
+        Console.WriteLine(amountOfDaysLived);
     }
 }
