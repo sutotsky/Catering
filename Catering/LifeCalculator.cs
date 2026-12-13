@@ -3,14 +3,14 @@
 /// <summary>
 /// Human lifecycle calculator.
 /// </summary>
-public class LifeCalculator
+public static class LifeCalculator
 {
     /// <summary>
     /// Calculates amount of days lived.
     /// </summary>
     /// <param name="birthday">Human date of birth.</param>
     /// <returns>Amount of days passed from the day of birth.</returns>
-    public Int32 CalculatesDayLifeDuration(DateTime birthday)
+    public static Int32 CalculatesDayLifeDuration(DateTime birthday)
     {
         if (birthday.Kind == DateTimeKind.Local)
         {
@@ -21,11 +21,11 @@ public class LifeCalculator
 
         if (birthday > now)
         {
-            throw new Exception("you inserted unacceptable date");
+            throw new Exception("You inserted unacceptable date.");
         }
 
         TimeSpan timeSpan = now - birthday;
-        Int32 days = timeSpan.Days;
+        Int32 days = (Int32) timeSpan.TotalDays;
 
         return days;
     }

@@ -20,11 +20,6 @@ public class Show
     /// </summary>
     public string Venue { get; set; }
 
-    public void venue()
-    {
-        
-    }
-
     /// <summary>
     /// Calculate the amount of ticket sold.
     /// </summary>
