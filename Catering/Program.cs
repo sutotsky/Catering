@@ -4,9 +4,12 @@ public static class Program
 {
     public static void Main(string[] args)
     {
-        DateTime birthday = new DateTime(1982, 03, 10);
-        Int32 amountOfDaysLived = LifeCalculator.CalculatesDayLifeDuration(birthday);
+        Console.WriteLine("Enter your revenue");
 
-        Console.WriteLine(amountOfDaysLived);
+        string userRevenueText = Console.ReadLine();
+        double userRevenue = double.Parse(userRevenueText);
+        double taxSum = IndividualEnterpreneurTaxCalculator.Simplified(userRevenue);
+
+        Console.WriteLine("You should pay " + taxSum);
     }
 }
